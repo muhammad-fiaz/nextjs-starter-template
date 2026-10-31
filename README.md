@@ -1,5 +1,10 @@
 # Next.js Starter Boilerplate with TypeScript, Tailwind CSS, and ESLint
- 
+
+ > [!WARNING]
+> **This repository is deprecated and no longer maintained.**
+>
+> Please use the new **[Next.js Starter](https://github.com/muhammad-fiaz/nextjs-starter)** repository for all new projects. It is the successor to this template and will receive future updates and improvements.
+
 Don't forget to give it a Star⭐ it will helps a lot
 
 This is a custom [Next.js](https://nextjs.org/) project template created with `nextjs-app`
